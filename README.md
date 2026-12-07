@@ -6,6 +6,10 @@ A [Vintage Story](https://www.vintagestory.at/) client mod that lists your nearb
 
 ![Screenshot](docs/screenshot.png)
 
+If you enjoy Minimap Waypoint List, you can support its development:
+
+<a href="https://buymeacoffee.com/jhuebel"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"></a>
+
 ## Features
 
 - Lists waypoints currently visible on the minimap, nearest first
